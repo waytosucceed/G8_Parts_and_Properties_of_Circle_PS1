@@ -1,0 +1,183 @@
+{
+  "heading": "G8_Parts of circle",
+  "topics": [
+    {
+      "heading": "Parts of circle",
+      "questions": [
+
+  {
+    "questionNo": 1,
+    "question": ["A line segment joining two points on a circle is called a:"],
+    "options": [
+      { "text": "Radius" },
+      { "text": "Arc" },
+      { "text": "Chord" },
+      { "text": "Secant" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["If the radius of a circle is 7 cm, then the diameter is:"],
+    "options": [
+      { "text": "7 cm" },
+      { "text": "14 cm" },
+      { "text": "28 cm" },
+      { "text": "21 cm" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["An arc smaller than a semicircle is called:"],
+    "options": [
+      { "text": "Minor Arc" },
+      { "text": "Major Arc" },
+      { "text": "Chord" },
+      { "text": "Tangent" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["The region bounded by a chord and an arc is:"],
+    "options": [
+      { "text": "Sector" },
+      { "text": "Segment" },
+      { "text": "Diameter" },
+      { "text": "Tangent" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["The arc of a quarter circle subtends an angle of ____ at the centre:"],
+    "options": [
+      { "text": "45°" },
+      { "text": "90°" },
+      { "text": "180°" },
+      { "text": "360°" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["The arc AB is:"],
+    "options": [
+      { "text": "Minor arc" },
+      { "text": "Major arc" },
+      { "text": "Semicircle" },
+      { "text": "Diameter" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 7,
+    "question": ["A tangent to a circle touches the circle at ______."],
+    "options": [
+      { "text": "Two points" },
+      { "text": "One point" },
+      { "text": "Three points" },
+      { "text": "Does not touch" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["How many tangents can be drawn to a circle from one external point?"],
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "Infinite" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["If the radius of a circle is 6 cm, what is the length of the tangent from a point 10 cm away from the center?"],
+    "options": [
+      { "text": "6 cm" },
+      { "text": "10 cm" },
+      { "text": "16 cm" },
+      { "text": "8 cm" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 10,
+    "question": ["The angle between a tangent and radius at the point of contact is always:"],
+    "options": [
+      { "text": "30°" },
+      { "text": "45°" },
+      { "text": "60°" },
+      { "text": "90°" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 11,
+    "question": ["A quarter circle is formed by dividing a circle into:"],
+    "options": [
+      { "text": "2 equal parts" },
+      { "text": "3 equal parts" },
+      { "text": "4 equal parts" },
+      { "text": "6 equal parts" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": ["A semicircle  is also known as:"],
+    "options": [
+      { "text": "Sector of 45°" },
+      { "text": "Sector of 180°" },
+      { "text": "Sector of 90°" },
+      { "text": "Full circle" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": ["The angle subtended by a semicircle at the center is:"],
+    "options": [
+      { "text": "45°" },
+      { "text": "60°" },
+      { "text": "90°" },
+      { "text": "180°" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": ["The blue shaded part in the following diagram is ………"],
+    "options": [
+      { "text": "Minor segment" },
+      { "text": "Major Segment" },
+      { "text": "Minor sector" },
+      { "text": "Major sector" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 15,
+    "question": ["The non-shaded part in the following diagram is ………"],
+    "options": [
+      { "text": "Minor segment" },
+      { "text": "Major Segment" },
+      { "text": "Minor sector" },
+      { "text": "Major sector" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/6.png"
+  }
+
+]
+
+    }
+  ]
+}
